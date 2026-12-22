@@ -25,8 +25,6 @@ I work in fintech operations and key accounts by day, and spend my evenings buil
 
 **[clienthello](https://github.com/ilodezis/clienthello)** — Wireshark-styled arcade game where you play a single packet trying to reach YouTube past Russia's DPI. Pick VLESS + Reality, Tor with a bridge, or WireGuard, then dodge RST storms, IP-ban walls, and mobile whitelists. One HTML file, no build step. [Play it](https://clienthello.ilodezis.com).
 
-**[stack](https://github.com/ilodezis/stack)** — Offline local-first PWA for tracking daily supplements, rituals, and skincare routines.
-
 ---
 
 ## Stats
