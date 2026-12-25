@@ -25,7 +25,7 @@ THEMES = {
 # Languages shown under one legend entry.
 MERGE = {"CSS": "HTML", "SCSS": "HTML"}
 LABELS = {"HTML": "HTML / CSS"}
-TOP_N = 6
+TOP_N = 7
 
 FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
 
